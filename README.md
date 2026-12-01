@@ -294,12 +294,6 @@ The measure was formatted as a percentage in Power BI.
 
 ---
 
-## 📊 Dashboard Preview
-
-![HR Analytics Dashboard](images/HR_Analytics_Dashboard.png)
-
----
-
 ## 📁 Project Structure
 
 Hr-Employee-Attrition-Analysis/
