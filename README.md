@@ -299,23 +299,18 @@ The measure was formatted as a percentage in Power BI.
 Hr-Employee-Attrition-Analysis/
 │
 ├── README.md
-│
 ├── data/
 │   ├── README.md
 │   └── employee_attrition_cleaned.csv
-│
 ├── sql/
 │   ├── README.md
 │   └── hr_attrition_analysis.sql
-│
 ├── powerbi/
 │   ├── README.md
 │   └── HR_Employee_Attrition.pbix
-│
 └── screenshots/
     ├── README.md
     └── HR_Attrition_Dashboard.png
-
 ---
 
 ## 🚀 Project Workflow
