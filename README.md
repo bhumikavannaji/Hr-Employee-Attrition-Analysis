@@ -302,23 +302,25 @@ The measure was formatted as a percentage in Power BI.
 
 ## 📁 Project Structure
 
-```text
 Hr-Employee-Attrition-Analysis/
 │
 ├── README.md
 │
 ├── data/
+│   ├── README.md
 │   └── employee_attrition_cleaned.csv
 │
 ├── sql/
+│   ├── README.md
 │   └── hr_attrition_analysis.sql
 │
 ├── powerbi/
-│   └── HR_Analytics_Dashboard.pbix
+│   ├── README.md
+│   └── HR_Employee_Attrition.pbix
 │
-└── images/
-    └── HR_Analytics_Dashboard.png
-```
+└── screenshots/
+    ├── README.md
+    └── HR_Attrition_Dashboard.png
 
 ---
 
